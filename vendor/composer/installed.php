@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'glpi-plugin/order',
-        'pretty_version' => '2.12.7',
-        'version' => '2.12.7.0',
-        'reference' => '010a23ccaf87eb959555b56d0734b70545348e45',
+        'pretty_version' => '2.12.8',
+        'version' => '2.12.8.0',
+        'reference' => 'f631324f5c0f86dc1da0332ffffa344997643ff5',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'glpi-plugin/order' => array(
-            'pretty_version' => '2.12.7',
-            'version' => '2.12.7.0',
-            'reference' => '010a23ccaf87eb959555b56d0734b70545348e45',
+            'pretty_version' => '2.12.8',
+            'version' => '2.12.8.0',
+            'reference' => 'f631324f5c0f86dc1da0332ffffa344997643ff5',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
